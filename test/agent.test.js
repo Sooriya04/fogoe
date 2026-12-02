@@ -20,7 +20,9 @@ test('Agent Manifest Builder: generates correct contract for Fastify + TypeScrip
     addons: ['redis'],
   });
 
+  const pkg = require('../package.json');
   assert.strictEqual(manifest.$schema, 'https://fogoe.dev/schema/agent-manifest.v1.json');
+  assert.strictEqual(manifest.fogoeVersion, pkg.version);
   assert.strictEqual(manifest.project.name, 'order-api');
   assert.strictEqual(manifest.project.runtime, 'fastify');
   assert.strictEqual(manifest.project.language, 'typescript');

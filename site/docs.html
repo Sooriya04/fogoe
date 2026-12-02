@@ -946,7 +946,7 @@
           <span>fogoe</span>
         </a>
         <span class="docs-badge">Docs</span>
-        <span class="version-tag">v1.2.0</span>
+        <span class="version-tag">v1.3.0</span>
       </div>
 
       <div class="nav-center">
@@ -1199,7 +1199,7 @@
           </div>
           <div class="code-content"><span class="prompt-char">$</span> npx fogoe create payment-api
 
-<span style="color:#38bdf8;">◇</span>  <span style="font-weight:700;">Welcome to Fogoe v1.2.0</span>
+<span style="color:#38bdf8;">◇</span>  <span style="font-weight:700;">Welcome to Fogoe v1.3.0</span>
 <span style="color:#71717a;">│</span>
 <span style="color:#38bdf8;">◇</span>  Select web framework › <span style="color:#34d399;">Fastify</span> (High-performance API)
 <span style="color:#38bdf8;">◇</span>  Select language      › <span style="color:#34d399;">TypeScript</span> (Strict NodeNext ESM)
@@ -1298,12 +1298,12 @@
                 <td><code>ci</code>, <code>docker</code>, <code>compose</code>, <code>queue</code>, <code>redis</code>, <code>zod</code>, <code>mailer</code>, <code>stripe</code>, <code>ratelimit</code>, <code>swagger</code>, <code>socket</code></td>
                 <td>Installs and integrates modular backend capabilities or DevOps pipelines into an existing project.</td>
               </tr>
-              <tr>
+              <tr id="cmd-doctor">
                 <td><code>fogoe doctor</code></td>
                 <td><code>[--fix] [--yes] [--json]</code></td>
                 <td>Audits project health, missing dependencies, broken path aliases, and unignored secrets with safe automated repairs.</td>
               </tr>
-              <tr>
+              <tr id="cmd-monitor">
                 <td><code>fogoe monitor</code></td>
                 <td><code>[--stats] [--tui] [--watch] [--json]</code></td>
                 <td>Probes server endpoint, database, Redis queue, and memory with real-time retro ANSI/TUI telemetry dashboard.</td>
@@ -2330,16 +2330,16 @@ router.<span class="fn">delete</span>(<span class="str">"/:id"</span>, productCo
 
           <div class="doc-card">
             <div class="doc-card-header">
-              <h4 class="doc-card-title">4. Project Doctor</h4>
-              <span class="doc-card-badge">fogoe doctor [--fix]</span>
+              <h4 class="doc-card-title">4. Native MCP Server Mode</h4>
+              <span class="doc-card-badge">fogoe mcp</span>
             </div>
             <p style="margin-bottom: 10px;">
-              Intelligent diagnostics suite to verify environment health, dependency consistency, and configuration integrity.
+              First-class Model Context Protocol server over stdio so AI coding agents can scaffold, generate CRUD slices, and self-heal projects directly via structured tools.
             </p>
             <ul class="doc-ul" style="margin-left: 16px; margin-bottom: 0; font-size: 0.84rem;">
-              <li>Audits Node.js version compatibility, missing lockfiles, and broken path aliases.</li>
-              <li>Validates <code>.env</code> presence against schema requirements.</li>
-              <li><code>fogoe doctor --fix</code>: Automatically repairs detected discrepancies and missing scripts.</li>
+              <li>Exposes <code>scaffold</code>, <code>generate</code>, <code>add</code>, <code>doctor</code>, and <code>monitor</code> as typed MCP tools.</li>
+              <li>Auto-generates stack-tailored <code>AGENTS.md</code> and <code>.cursorrules</code> alongside <code>fogoe.agent.json</code>.</li>
+              <li>Zero shell-escaping overhead for Cursor, Antigravity, and Claude Code.</li>
             </ul>
           </div>
         </div>

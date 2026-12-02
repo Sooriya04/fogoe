@@ -89,9 +89,17 @@ function buildAgentManifest(options = {}) {
     inspectStatus: 'npx fogoe status --json',
   };
 
+  let fogoeVersion = '1.3.0';
+  try {
+    const pkg = require('../../package.json');
+    if (pkg && pkg.version) {
+      fogoeVersion = pkg.version;
+    }
+  } catch {}
+
   return {
     $schema: 'https://fogoe.dev/schema/agent-manifest.v1.json',
-    fogoeVersion: '1.2.0',
+    fogoeVersion,
     project: {
       name,
       runtime,
